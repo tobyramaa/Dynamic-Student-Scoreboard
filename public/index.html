@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Student Scoreboard</title>
+</head>
+
+<body class="bg-gradient-to-r from-teal-300 to-blue-300 min-h-screen flex justify-center pt-20 px-4">
+
+  <div class="bg-white/80 backdrop-blur-md shadow-xl rounded-2xl w-full max-w-md p-6 sm:p-8 transition-transform duration-300 hover:scale-105">
+    <h1 class="text-2xl font-bold text-center mb-6">Student Scoreboard</h1>
+
+    <div class="mb-6">
+      <label class="text-sm font-semibold" for="minScore">Filter by minimum score: </label>
+      <input 
+        class="w-full mt-2 p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-400 transition-all duration-300" 
+        id="filterInput" 
+        type="number" 
+        placeholder="Enter Minimum score....">
+    </div>
+
+    <div class="bg-gray-50 rounded-lg p-4 shadow-inner overflow-x-auto">
+      <table class="w-full text-left min-w-[300px]">
+        <thead>
+          <tr class="border-b">
+            <th class="py-2">Student</th>
+            <th class="py-2">Score</th>
+          </tr>
+        </thead>
+        <tbody class="space-y-2 transition-all duration-300" id="studentList">
+
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-6 flex justify-between text-sm font-semibold">
+      <p>Total Students: <span id="totalStudents">0</span></p>
+      <p>Average Score: <span id="averageScore">0</span></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
